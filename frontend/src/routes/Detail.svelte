@@ -4,8 +4,8 @@
     import { link, push } from 'svelte-spa-router'
     import { is_login, username } from "../lib/store"
     import { marked } from 'marked'
-    import moment from 'moment/min/moment-with-locales' 
-    moment.locale('ko')    
+    import moment from 'moment/min/moment-with-locales'
+    moment.locale('ko')
 
     export let params = {}
     //Detail 컴포넌트를 호출할때 전달한 파라미터 값을 읽으려면 다음과 같이 params 변수를 선언

@@ -1,1 +1,3 @@
 ctrl + shift + p 누르고 modify_date = Column(DateTime, nullable=False) 입력 그 뒤로는 같음
+
+// store 전역변수
