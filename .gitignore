@@ -7,6 +7,8 @@
 # Node.js
 node_modules/
 # dist
+dist-ssr
+*.local
 
 # SQLite 데이터베이스
 # *.db
